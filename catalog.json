@@ -239,16 +239,26 @@
   "tracks" : [
     {
       "ar" : "العلوم الفيزيائية وعلوم الحياة والأرض",
+      "branches" : [
+        "b2_pc",
+        "b2_svt"
+      ],
       "fr" : "Sciences physiques et SVT",
       "id" : "sciences"
     },
     {
       "ar" : "العلوم الفيزيائية",
+      "branches" : [
+        "b2_pc"
+      ],
       "fr" : "Sciences physiques",
       "id" : "physics"
     },
     {
       "ar" : "العلوم الزراعية",
+      "branches" : [
+        "b2_agr"
+      ],
       "fr" : "Sciences agronomiques",
       "id" : "agro"
     }
