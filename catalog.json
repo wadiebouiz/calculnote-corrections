@@ -122,6 +122,17 @@
       "year" : 2021
     },
     {
+      "file" : "corr_pc_2026_normale.bin",
+      "id" : "pc-2026-normale",
+      "pages" : 8,
+      "session" : "normale",
+      "sha256" : "9d73ba8fcef7a281a0f50044ead34e3e5d0834465241da36c3580851baf3aa62",
+      "size" : 362903,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2026
+    },
+    {
       "file" : "corr_pc_2025_normale.bin",
       "id" : "pc-2025-normale",
       "pages" : 10,
@@ -186,6 +197,28 @@
       "subject" : "pc",
       "track" : "physics",
       "year" : 2023
+    },
+    {
+      "file" : "corr_pc_2022_normale.bin",
+      "id" : "pc-2022-normale",
+      "pages" : 10,
+      "session" : "normale",
+      "sha256" : "604433a6b61b622a346a47457074412ed2d4816c8c39c42165ef6798fad7b0ac",
+      "size" : 466354,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2022
+    },
+    {
+      "file" : "corr_pc_2022_rattrapage.bin",
+      "id" : "pc-2022-rattrapage",
+      "pages" : 8,
+      "session" : "rattrapage",
+      "sha256" : "3c3a781ef58714afe46dde58c71b08638ea6b5b5d2779f6b15784ae07874b111",
+      "size" : 417291,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2022
     }
   ],
   "format" : 1
