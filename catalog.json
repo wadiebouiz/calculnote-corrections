@@ -1,0 +1,192 @@
+{
+  "corrections" : [
+    {
+      "file" : "corr_maths_2026_normale.bin",
+      "id" : "maths-2026-normale",
+      "pages" : 7,
+      "session" : "normale",
+      "sha256" : "ac5fb64b156a25a95ec05f0515d1dbf5fb9f859f12e2a6e0ea97a50d593ecc07",
+      "size" : 275828,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2026
+    },
+    {
+      "file" : "corr_maths_2026_rattrapage.bin",
+      "id" : "maths-2026-rattrapage",
+      "pages" : 6,
+      "session" : "rattrapage",
+      "sha256" : "68711da55296f994508e08ed4223d0a0377133198fd6cdc603c617a6c35d5a26",
+      "size" : 233602,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2026
+    },
+    {
+      "file" : "corr_maths_2025_rattrapage.bin",
+      "id" : "maths-2025-rattrapage",
+      "pages" : 6,
+      "session" : "rattrapage",
+      "sha256" : "46babb8c768999aee1488b1f1785fadacb17d971e9bade2d464ce682803d87b6",
+      "size" : 264665,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2025
+    },
+    {
+      "file" : "corr_maths_2024_normale.bin",
+      "id" : "maths-2024-normale",
+      "pages" : 10,
+      "session" : "normale",
+      "sha256" : "0a1571ca9b4c927b997158d8acdba739738bd172b7ed00bbe05becbf37ebd935",
+      "size" : 294188,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2024
+    },
+    {
+      "file" : "corr_maths_2024_rattrapage.bin",
+      "id" : "maths-2024-rattrapage",
+      "pages" : 5,
+      "session" : "rattrapage",
+      "sha256" : "456a7d2c98654732bd7d3f03ea92e36eaeb38f2ba0390de07b8d4d2a63d2fc0e",
+      "size" : 235648,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2024
+    },
+    {
+      "file" : "corr_maths_2023_normale.bin",
+      "id" : "maths-2023-normale",
+      "pages" : 6,
+      "session" : "normale",
+      "sha256" : "cfe026aa8d89aedbcf3e36acbf809e8e4d447067bdc9a3e1bd0f21b66d360a32",
+      "size" : 255901,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2023
+    },
+    {
+      "file" : "corr_maths_2023_rattrapage.bin",
+      "id" : "maths-2023-rattrapage",
+      "pages" : 7,
+      "session" : "rattrapage",
+      "sha256" : "e8e5c53f4566f660df36bd8006f88158d62479790833dbdae71aca1c7c65d344",
+      "size" : 268927,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2023
+    },
+    {
+      "file" : "corr_maths_2022_normale.bin",
+      "id" : "maths-2022-normale",
+      "pages" : 7,
+      "session" : "normale",
+      "sha256" : "0ad0c2b22b9dc8ca2eac44bd91aef56add55edd3db19d993522646ebd00650cf",
+      "size" : 238502,
+      "subject" : "maths",
+      "track" : "agro",
+      "year" : 2022
+    },
+    {
+      "file" : "corr_maths_2022_rattrapage.bin",
+      "id" : "maths-2022-rattrapage",
+      "pages" : 6,
+      "session" : "rattrapage",
+      "sha256" : "c4a78bcc9dfb704f01d8364d5bc5482bb793e04bca48e718cd9832443f5d039f",
+      "size" : 268798,
+      "subject" : "maths",
+      "track" : "agro",
+      "year" : 2022
+    },
+    {
+      "file" : "corr_maths_2021_normale.bin",
+      "id" : "maths-2021-normale",
+      "pages" : 7,
+      "session" : "normale",
+      "sha256" : "35134d9133d9d5ab07eb821c2d2bb9c51bcaf9160009e4c74bbc954c7f751101",
+      "size" : 283787,
+      "subject" : "maths",
+      "track" : "agro",
+      "year" : 2021
+    },
+    {
+      "file" : "corr_maths_2021_rattrapage.bin",
+      "id" : "maths-2021-rattrapage",
+      "pages" : 7,
+      "session" : "rattrapage",
+      "sha256" : "fc1f8ad0c9d5a142b7a42227b7123496c0485f10b30a2d290411549a3201ae21",
+      "size" : 279901,
+      "subject" : "maths",
+      "track" : "sciences",
+      "year" : 2021
+    },
+    {
+      "file" : "corr_pc_2025_normale.bin",
+      "id" : "pc-2025-normale",
+      "pages" : 10,
+      "session" : "normale",
+      "sha256" : "84643401d0ab460eabe6653343efcd20e9be518393da8ff3f59dbedd2dcede85",
+      "size" : 396196,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2025
+    },
+    {
+      "file" : "corr_pc_2025_rattrapage.bin",
+      "id" : "pc-2025-rattrapage",
+      "pages" : 10,
+      "session" : "rattrapage",
+      "sha256" : "880ee5428bf0463624c139eaa41c32fca51620a29ad4d23435b878a83c680c3d",
+      "size" : 371381,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2025
+    },
+    {
+      "file" : "corr_pc_2024_normale.bin",
+      "id" : "pc-2024-normale",
+      "pages" : 8,
+      "session" : "normale",
+      "sha256" : "52217a732c706149c4c9d3aebe1defaa3e9307b561024a12725eeb2a4a6c1748",
+      "size" : 362704,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2024
+    },
+    {
+      "file" : "corr_pc_2024_rattrapage.bin",
+      "id" : "pc-2024-rattrapage",
+      "pages" : 8,
+      "session" : "rattrapage",
+      "sha256" : "f4a9d003b1445114dac861d116fc647b9cddf6864623e5e36db29caa8f5a0ad4",
+      "size" : 372253,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2024
+    },
+    {
+      "file" : "corr_pc_2023_normale.bin",
+      "id" : "pc-2023-normale",
+      "pages" : 11,
+      "session" : "normale",
+      "sha256" : "be374a5647d628d9d7ea8ad12e92fcfbca0cd2ea13f30f08eb85695538f482d0",
+      "size" : 400341,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2023
+    },
+    {
+      "file" : "corr_pc_2023_rattrapage.bin",
+      "id" : "pc-2023-rattrapage",
+      "pages" : 6,
+      "session" : "rattrapage",
+      "sha256" : "b3d9b102fc426395e7fd9bf5df076134d7a0f434bcfa1d6e50203681f1a650f1",
+      "size" : 266881,
+      "subject" : "pc",
+      "track" : "physics",
+      "year" : 2023
+    }
+  ],
+  "format" : 1
+}
