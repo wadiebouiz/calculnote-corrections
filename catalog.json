@@ -219,6 +219,17 @@
       "subject" : "pc",
       "track" : "physics",
       "year" : 2022
+    },
+    {
+      "file" : "corr_svt_2026_normale.bin",
+      "id" : "svt-2026-normale",
+      "pages" : 10,
+      "session" : "normale",
+      "sha256" : "389c9a3f9975ace1cc1688800b786650b189e6239a21e5742bcf221cd5c69675",
+      "size" : 421814,
+      "subject" : "svt",
+      "track" : "svt",
+      "year" : 2026
     }
   ],
   "format" : 1,
@@ -234,6 +245,12 @@
       "family" : "sciences",
       "fr" : "Physique-Chimie",
       "id" : "pc"
+    },
+    {
+      "ar" : "علوم الحياة والأرض",
+      "family" : "sciences",
+      "fr" : "SVT",
+      "id" : "svt"
     }
   ],
   "tracks" : [
@@ -261,6 +278,14 @@
       ],
       "fr" : "Sciences agronomiques",
       "id" : "agro"
+    },
+    {
+      "ar" : "علوم الحياة والأرض",
+      "branches" : [
+        "b2_svt"
+      ],
+      "fr" : "Sciences de la vie et de la Terre",
+      "id" : "svt"
     }
   ]
 }
