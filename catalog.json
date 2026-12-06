@@ -221,5 +221,36 @@
       "year" : 2022
     }
   ],
-  "format" : 1
+  "format" : 1,
+  "subjects" : [
+    {
+      "ar" : "الرياضيات",
+      "family" : "maths",
+      "fr" : "Mathématiques",
+      "id" : "maths"
+    },
+    {
+      "ar" : "الفيزياء والكيمياء",
+      "family" : "sciences",
+      "fr" : "Physique-Chimie",
+      "id" : "pc"
+    }
+  ],
+  "tracks" : [
+    {
+      "ar" : "العلوم الفيزيائية وعلوم الحياة والأرض",
+      "fr" : "Sciences physiques et SVT",
+      "id" : "sciences"
+    },
+    {
+      "ar" : "العلوم الفيزيائية",
+      "fr" : "Sciences physiques",
+      "id" : "physics"
+    },
+    {
+      "ar" : "العلوم الزراعية",
+      "fr" : "Sciences agronomiques",
+      "id" : "agro"
+    }
+  ]
 }
